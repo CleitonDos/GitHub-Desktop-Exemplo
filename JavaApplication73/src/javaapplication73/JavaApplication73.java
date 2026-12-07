@@ -1,20 +1,17 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
+
 package javaapplication73;
 
 /**
  *
- * @author m289010
+ * Cleiton dos Reis
  */
 public class JavaApplication73 {
 
     /**
-     * @param args the command line arguments
+     * Principal 
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        System.out.println("Helo Word");
     }
     
 }
